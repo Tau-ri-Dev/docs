@@ -30,7 +30,7 @@ html {
 	margin: 0 auto;
 }
 
-.sl-markdown-content img:not(:where(.not-content *)):not([alt="Diagram"]) {
+.sl-markdown-content img:not(:where(.not-content *)):not(.absolute-size):not([alt="Diagram"]) {
 	width: 100%;
 }
 

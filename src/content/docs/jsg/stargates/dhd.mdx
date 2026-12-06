@@ -9,11 +9,11 @@ import SeeAlso from '/src/components/SeeAlso.astro'
 import SubjectToChange from '/src/components/SubjectToChange.astro'
 import { Aside, Badge, Code } from '@astrojs/starlight/components';
 
-Dial Home Device - DHD for short - are the basic input devices for stargates. 
+Dial Home Device - DHD for short - is the basic input dialing device for stargates. 
 They are devices with 38 buttons symbolizing the constellations visible from Earth in the case of the MilkyWay DHD or the constellations visible from Lantea in the case of the 
 Pegasus DHD and a large activation button (big red button, big blue button).
 
-DHD is not only a keyboard - an input device, but also a power source for the stargates it is connected to. DHD generates power from liquid refined naquadah using cold fusion. 
+DHD is not only a keyboard - an input device, but also a power source for the stargates it is connected to. **DHD generates power from liquid refined naquadah** using cold fusion (see [Inserting upgrades](#inserting-upgrades)). 
 The DHD connects to the stargate automatically - wirelessly.
 
 |  |  |  |  |  |
@@ -24,6 +24,42 @@ The DHD connects to the stargate automatically - wirelessly.
 DHD needs a main control crystal to function. This is the crystal that directs the raw energy and stabilizes it. Therefore, the main control crystal is absolutely necessary for the DHD to function properly.
 
 Entering a symbol is done by pressing the appropriate button with the corresponding glyph. Activating and deactivating stargate is done by pressing big button (big red button or big blue button). Only the outgoing wormhole can be terminated!
+
+<SeeAlso label="Address system" link="/jsg/stargates/getting-started/#address-system"/>
+
+## Assembly
+To make a DHD actually work, you need to assembly it first after crafting. The result of the crafting recipe is no longer fully set-up DHD, but only a DHD table.
+<img class="absolute-size" align="left" src="/assets/jsg/dhd/assembly/table.webp" alt="DHD table" width="200px"/>
+
+These are all the parts of a DHD (in this case the Milky Way one - Pegasus DHD has similar parts):<br/>
+From left to right: **Bright Red Button, Buttons Console, Control Crystals, Main Control Crystal, Upgrades Cover Plate**
+<img src="/assets/jsg/dhd/assembly/parts.webp" alt="DHD parts"/>
+
+A schematic (Milky Way or Pegasus) can help you with assembling the DHD. It will show you which components are missing and where to place them when held.
+<img src="/assets/jsg/dhd/assembly/schematic.webp" alt="Schematic usage"/>
+
+To disassemble a part of DHD, simply click with the JSG screwdriver on the target part.
+
+### Inserting upgrades
+DHD can be equipped with upgrades, all upgrades can be placed in the upgrades slots under the cover. To uncover the slots, you need to click with the JSG screwdriver on the cover.
+
+|  |  |  |  |  |
+|--|--|--|--|--|
+|  | <center>![](/assets/jsg/dhd/assembly/upgrades_covered.webp)</center> | <center>![](/assets/jsg/dhd/assembly/upgrades_slots.webp)</center> | <center>![](/assets/jsg/dhd/assembly/upgrades_in.webp)</center> |  |
+|  | <center>Covered Upgrades Slots</center> | <center>Open Upgrades Slots</center> | <center>Crystals inside Upgrade Slots</center> |  |
+
+There is also the **fluid tank** under the cover. You can right-click it with bucket of refined naquadah to fill it.
+
+All these upgrades add additional functions or improve the functions of the DHD. 
+These upgrades are not required for normal operation of the DHD and Stargate.
+
+|  |  |  |  |  |
+|--|--|--|--|--|
+|  | <center><div style="width: 100px">![](/assets/jsg/dhd/upgrade_glyph.webp)</div></center> |  |  <center><div style="width: 100px">![](/assets/jsg/dhd/upgrade_efficiency.webp)</div></center> |  |
+|  | <center>DHD Glyph Crystal</center> |  | <center>Efficiency Upgrade <Badge text="Planned" variant="note"/></center> |  |
+
+- **DHD glyph crystal:** This upgrade allows you to lock 8 and 9 chevron on stargate - dial address with 8 and 9 glyphs
+- **Efficiency crystal:** This upgrade increases efficiency of cold fusion. After inserting crystal, efficiency of cold fusion increases by 1.4x
 
 ## Variants
 There are 2 types of DHD: MilkyWay and Pegasus. Each of these types can only be connected to a certain type of stargate, depending on what addressing system the stargate and DHD operate with.
@@ -50,14 +86,29 @@ Once the address is complete dialer helper will automatically turn off.<br/>
 Dialer helper activation and dialer helper colors can be set in [DHD config](/jsg/configuration/general/#dialhomedevicetoml-file)
 
 ## Quick abort
-Pegasus DHD has a quick abort function. This function is only available for Pegasus DHD because address is stored in buffer - stargate enters symbols sequentially and if abort were to occur without this function, entry would be interrupted in the exact order in which the address was entered on the DHD.
+DHD has a quick abort function. This feature is only available for Pegasus DHD by default because address is stored in buffer - stargate enters symbols sequentially and if abort were to occur without this function, entry would be interrupted in the exact order in which the address was entered on the DHD.
+However, this feature comes into place on the Milky Way DHD as well when the option of DHD dialing style inside BW config is set to `SPIN_ENGAGE` (see [Stargate#tabs](/jsg/stargates/stargate/#tabs)).
 
-This function is activated by pressing the Big Blue Button - BBB together with the SHIFT key. At this moment the DHD interrupts the input and stargate interrupts the input sequence. Before entering  new address it is necessary to wait a few seconds so as not to interrupt the new input sequence.
+This function is activated by pressing the Big Blue Button - BBB (or Bright Red Button - BRB) together with the `SHIFT` key. At this moment the DHD interrupts the input and stargate interrupts the input sequence. Before entering new address it is necessary to wait a few seconds so as not to interrupt the new input sequence.
 
 This function interrupts input sequence for DHD and for stargate!
 
-## GUI (Interface)
-<SubjectToChange />
+## Universe dialer
+Universe Dialer is a portable version of the DHD for Universe stargate. Universe Dialer cannot power stargate, but it does have features that a regular 
+DHD does not have, e.g. dialing nearby gates, [storing addresses in memory](/jsg/stargates/stargate/#modules-upgrades), 
+[manual dialing](/jsg/stargates/manual-dialing/) or displaying stargate status
+<center><div style="max-width: 500px">![Universe dialer](https://files.justsgmod.eu/universe_dialer.png_1671830326.png)</div></center>
+Scroll between sections using the `mouse wheel` while holding down the `ctrl` key. Scroll within sections (in the list) using the `mouse wheel` while holding down the `shift` key.
+
+<SeeAlso label="Manual dialing" link="/jsg/stargates/manual-dialing/"/>
+
+
+## Old system (below version 6.0)
+<Aside type="caution" title="Only in JSG bellow version 6.0.0.0">
+	Mechanics in this section have been removed in versions 6.0+ and replaced with interactive assembly mechanic.<br/>
+  See [Assembly](#assembly).
+</Aside>
+### GUI (Interface)
 DHD GUI can be opened by right-clicking on the rear bottom of the DHD. This GUI displays all useful information and allows installation of upgrades that extend the DHD's functionality.
 Unlike the classic Minecraft GUI, there are pull-out tabs here. Some tabs only appear after installing the appropriate upgrade.
 
@@ -71,13 +122,13 @@ Description of individual slots:
 - Status lights (5): Insertion of control crystal, connection with stargate, cold fusion status
 
 
-### Overlay tab
+#### Overlay tab
 This tab is used to change the texture of DHD. This is done by inserting a specific item or block into the slot in this tab. 
 More about Overlays can be found in section [stargates/stargate](/jsg/stargates/stargate/)
 
 New DHD models currently do not have the ability to change textures based on location in a biome / dimension
 
-## Upgrades
+### Old upgrades
 DHD can be equipped with upgrades, all upgrades can be placed in the DHD GUI in predefined positions. All these upgrades add additional functions or improve the functions / features of the DHD. These upgrades are not required for normal operation of the DHD and Stargate.
 
 |  |  |  |  |  |  |  |
@@ -88,12 +139,3 @@ DHD can be equipped with upgrades, all upgrades can be placed in the DHD GUI in 
 - **DHD glyph crystal:** This upgrade allows you to lock 8 and 9 chevron on stargate - dial address with 8 and 9 glyphs
 - **Efficiency crystal:** This upgrade increases efficiency of cold fusion. After inserting crystal, efficiency of cold fusion increases by 1.4x
 - **Capacity crystal:** This upgrade increases the internal storage of liquid naquadah. Once inserted, the capacity will be doubled
-
-## Universe dialer
-Universe Dialer is a portable version of the DHD for Universe stargate. Universe Dialer cannot power stargate, but it does have features that a regular 
-DHD does not have, e.g. dialing nearby gates, [storing addresses in memory](/jsg/stargates/stargate/#modules-upgrades), 
-[manual dialing](/jsg/stargates/manual-dialing/) or displaying stargate status
-<center><div style="max-width: 500px">![Universe dialer](https://files.justsgmod.eu/universe_dialer.png_1671830326.png)</div></center>
-Scroll between sections using the `mouse wheel` while holding down the `ctrl` key. Scroll within sections (in the list) using the `mouse wheel` while holding down the `shift` key.
-
-<SeeAlso label="Address system" link="/jsg/stargates/getting-started/#address-system"/>
