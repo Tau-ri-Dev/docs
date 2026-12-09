@@ -105,14 +105,14 @@ Functions that will give you generic informations about the stargate.
 <details>
 <summary>Returns all local stargate [address system](/jsg/stargates/getting-started/#address-system) addresses</summary>
 **Returns:**<br/>
-- `addressMap` : *Table* - Table with stargate addresses for each symbol typ
+- `addressMap` : *Table* - Table with stargate addresses for each symbol type (`{modid:symboltype} = {address}`), for example: `{["jsg:milkyway"] = {"Auriga", "Cetus", "Centaurus", "Cancer", "Scutum", "Eridans", "Canis Minor", "Serpens Caput"}, ...}`
 </details>
 
 #### getDialedAddress() ★
 <details>
 <summary>Returns current entered glyphs in stargate buffer</summary>
 **Returns:**<br/>
-- `address` : *Table* - Table with dialed symbols
+- `address` : *Table* - Table with dialed symbols e.g. for an in progress dial: `{"Auriga", "Cetus"}`
 </details>
 
 #### getNearbyGates(`gateType`, `ignoreGateType`, `checkAddressAndEnergy`) ★
@@ -126,7 +126,7 @@ Functions that will give you generic informations about the stargate.
 **Returns:**<br/>
 - `success` : *Boolean* - True if no error occurred during processing, otherwise false
 - `response` : *String* - ["gate_not_merged", "success"]
-- `gates` : *Table* - Table with available gates, theire addresses and symbols required to dial
+- `gates` : *Table* - Table with available gates, theire addresses and symbols required to dial of the form: `{gateType = {[{sym1, sym2, ..., sym7, sym8}]=minToDialIncPoO, ...}, ...}` where sym1, ... are of the symbol type used by the gate the method was executed on
 </details>
 
 #### getTopSymbol()
@@ -212,7 +212,7 @@ Functions that will return informations about energy storage of the stargate.
 **Returns:**<br/>
 - `success` : *Boolean* - True if no error occurred during processing, otherwise false
 - `response` : *String* - ["not_merged", "address_malformed", "energy_map"]
-- `energyMap` : *Table* - Optional when `response` is "energy_map": contain 3 entries: \{open, keepAlive, canOpen\}
+- `energyMap` : *Table* - Optional when `response` is "energy_map": contain 3 entries: \{open: *int*, keepAlive: *int*, canOpen: *boolean*\}
 </details>
 
 ### Dialing methods
@@ -297,7 +297,7 @@ This method cannot be used on Pegasus gates properly.
 <details>
 <summary>Spins the ring and engages the symbol</summary>
 **Parameters:**<br/>
-- `symbol` : *Int|String* - Symbol ID or english name (for point of origins "Point Of Origin" is also accepted)
+- `symbol` : *Int|String* - Symbol ID or english name (case insensitive and for point of origins "Point Of Origin" is also accepted)
 
 **Returns:**<br/>
 - `success` : *Boolean* - True if no error occurred during processing, otherwise false
