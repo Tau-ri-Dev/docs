@@ -1,0 +1,35 @@
+---
+interface Props {
+  src: string;
+  width?: string;
+  height?: string;
+  alt?: string;
+  class?: string;
+}
+
+const {
+  src,
+  width = "1em",
+  height = "1em",
+  alt,
+  class: className,
+} = Astro.props;
+---
+
+<span
+  class:list={["themed-mask", className]}
+  style={`--mask-image: url("${src}"); width: ${width}; height: ${height};`}
+  role={alt ? "img" : undefined}
+  aria-label={alt}
+  aria-hidden={alt ? undefined : "true"}
+></span>
+
+<style>
+  .themed-mask {
+    display: inline-block;
+    flex: none;
+    background-color: var(--sl-color-text);
+    mask: var(--mask-image) center / contain no-repeat;
+    -webkit-mask: var(--mask-image) center / contain no-repeat;
+  }
+</style>
