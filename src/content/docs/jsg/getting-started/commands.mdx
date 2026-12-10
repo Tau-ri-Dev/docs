@@ -66,6 +66,19 @@ If the parameters [x y z] are not filled in, the address can be changed by looki
 | `map`       | JSG:Core Symbol Type        | Specifies a changing address map                               | Valid symbol type    |
 | `glyphID`x8 | String \| int               | 8x name of symbols from selected map 	                         | 8x Valid symbol      |
 
+## > SGSetStaticAddress
+Command changes the static address of the target stargate according to the parameters specified by the command.<br/>
+If the parameters [x y z] are not filled in, the address can be changed by looking at the base block of the stargate for which static the address change is requested..
+
+**Command format:** `/jsg sgsetstaticaddress [<x> <y> <z>] <map> <glyphID>x8`<br/>
+**Permission level:** 2<br/>
+
+| Parameter   | Type                        | Description                                                    | Values               |
+|-------------|-----------------------------|----------------------------------------------------------------|----------------------|
+| `x y z`     | BlockPos                    | Specifies the position of stargate in the world                | Valid blockpos       |
+| `map`       | JSG:Core Symbol Type        | Specifies a changing address map                               | Valid symbol type    |
+| `glyphID`x8 | String \| int               | 8x name of symbols from selected map 	                         | 8x Valid symbol      |
+
 ## > Prepare <Badge text="Developer's command" variant="danger" />
 <Aside type="caution">This command is designed for developers!<br/>If you break your world because of this command, don't ask for help after that.</Aside>
 
