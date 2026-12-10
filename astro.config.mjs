@@ -240,7 +240,35 @@ export default defineConfig({
                             label: 'JSG: Rings and Transporters',
                             link: '/jsg-transporters/',
                             icon: "bars",
-                            items: ["jsg-transporters"],
+                            items: [
+                                "jsg-transporters",
+                                {
+                                    label: 'Getting started',
+                                    items: [{ autogenerate: { directory: 'jsg-transporters/getting-started' } }],
+                                },
+                                {
+                                    label: 'Configuration',
+                                    items: [{ autogenerate: { directory: 'jsg-transporters/configuration' } }],
+                                },
+                                {
+                                    label: 'Data',
+                                    items: [{ autogenerate: { directory: 'jsg-transporters/data' } }],
+                                },
+                                {
+                                    label: 'Transport Rings',
+                                    items: [
+                                        { autogenerate: { directory: 'jsg-transporters/transport-rings' } },
+                                        {
+                                            label: 'Glyphs',
+                                            items: [{ autogenerate: { directory: 'jsg-transporters/transport-rings_glyphs' } }],
+                                        }
+                                    ],
+                                },
+                                {
+                                    label: 'Energy',
+                                    items: [{ autogenerate: { directory: 'jsg-transporters/energy' } }],
+                                }
+                            ],
                         },
                         {
                             id: 'jsg-destiny',
