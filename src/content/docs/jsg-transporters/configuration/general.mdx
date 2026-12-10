@@ -1,0 +1,26 @@
+---
+title: General Config
+slug: jsg/configuration/general
+description: General config files of JSG mod
+sidebar:
+  order: 0
+---
+import { Aside, Badge, Code } from '@astrojs/starlight/components';
+import generalConfig from '/src/inc/config/jsg/transporters/General.toml?raw'
+import energyConfig from '/src/inc/config/jsg/transporters/Energy.toml?raw'
+
+### Clientside
+Config files for the mod can be found within your minecraft profile under `/config/jsg/transporters`<br/>
+When in single player, settings marked SERVER or CLIENT will be used. When playing on a server, only settings marked CLIENT will be used.
+
+### Serverside
+Config files for the mod can be found server root directory under `/config/jsg/transporters`<br/>
+Only settings marked SERVER will be used
+
+## General.toml file
+This config file is responsible of holding options of general configurations.
+<Code code={generalConfig} lang="toml" title="General.toml" />
+
+## Energy.toml file
+This config file is responsible of holding options of energy configurations.
+<Code code={energyConfig} lang="toml" title="Energy.toml" />

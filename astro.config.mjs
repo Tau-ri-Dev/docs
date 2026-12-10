@@ -236,11 +236,11 @@ export default defineConfig({
                             ],
                         },
                         {
-                            id: 'jsg-rings',
+                            id: 'jsg-transporters',
                             label: 'JSG: Rings and Transporters',
-                            link: '/jsg-rings/',
+                            link: '/jsg-transporters/',
                             icon: "bars",
-                            items: ["jsg-rings"],
+                            items: ["jsg-transporters"],
                         },
                         {
                             id: 'jsg-destiny',
