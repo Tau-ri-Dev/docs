@@ -8,6 +8,8 @@ sidebar:
 import SeeAlso from '/src/components/SeeAlso.astro'
 import SubjectToChange from '/src/components/SubjectToChange.astro'
 import { Aside, Badge, Code } from '@astrojs/starlight/components';
+import ScaledImage from '/src/components/ScaledImage.astro';
+import CommingSoon from '/src/components/CommingSoon.astro';
 
 Dial Home Device - DHD for short - is the basic input dialing device for stargates. 
 They are devices with 38 buttons symbolizing the constellations visible from Earth in the case of the MilkyWay DHD or the constellations visible from Lantea in the case of the 
@@ -18,7 +20,7 @@ The DHD connects to the stargate automatically - wirelessly.
 
 |  |  |  |  |  |
 |--|--|--|--|--|
-|  | <center><div style="width: 100px">![](/assets/jsg/dhd/dhd_main_milkyway.webp)</div></center> |  | <center><div style="width: 100px">![](/assets/jsg/dhd/dhd_main_pegasus.webp)</div></center> |  |
+|  | <center><ScaledImage src="https://raw.githubusercontent.com/Tau-ri-Dev/Mod-JSG/refs/heads/1.20.1/src/main/resources/assets/jsg/textures/item/dhd_element/milkyway_dhd_main_control_crystal.png"  /></center> |  | <center><ScaledImage src="https://raw.githubusercontent.com/Tau-ri-Dev/Mod-JSG/refs/heads/1.20.1/src/main/resources/assets/jsg/textures/item/dhd_element/pegasus_dhd_main_control_crystal.png" /></center> |  |
 |  | <center>Milky Way DHD<br/>Control Crystal</center> |  | <center>Pegasus DHD<br/>Control Crystal</center> |  |
 
 DHD needs a main control crystal to function. This is the crystal that directs the raw energy and stabilizes it. Therefore, the main control crystal is absolutely necessary for the DHD to function properly.
@@ -55,11 +57,13 @@ These upgrades are not required for normal operation of the DHD and Stargate.
 
 |  |  |  |  |  |
 |--|--|--|--|--|
-|  | <center><div style="width: 100px">![](/assets/jsg/dhd/upgrade_glyph.webp)</div></center> |  |  <center><div style="width: 100px">![](/assets/jsg/dhd/upgrade_efficiency.webp)</div></center> |  |
-|  | <center>DHD Glyph Crystal</center> |  | <center>Efficiency Upgrade <Badge text="Planned" variant="note"/></center> |  |
+|  | <center><ScaledImage src="https://raw.githubusercontent.com/Tau-ri-Dev/Mod-JSG/refs/heads/1.20.1/src/main/resources/assets/jsg/textures/item/upgrade/extended_address_dialing_crystal.png" /></center> |  |  <center><div style="width: 160px">![](/assets/jsg/dhd/upgrade_efficiency.webp)</div></center> |  |
+|  | <center>Extended Address Dialing Crystal</center> |  | <center>Efficiency Crystal <Badge text="Planned" variant="note"/></center> |  |
 
-- **DHD glyph crystal:** This upgrade allows you to lock 8 and 9 chevron on stargate - dial address with 8 and 9 glyphs
+- **DHD glyph crystal:** This upgrade allows you to lock an additional chevron on the stargate, up to all 9 - dial addresses with 8 and 9 glyphs
+<CommingSoon >
 - **Efficiency crystal:** This upgrade increases efficiency of cold fusion. After inserting crystal, efficiency of cold fusion increases by 1.4x
+</CommingSoon>
 
 ## Variants
 There are 2 types of DHD: MilkyWay and Pegasus. Each of these types can only be connected to a certain type of stargate, depending on what addressing system the stargate and DHD operate with.
