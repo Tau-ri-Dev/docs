@@ -1,0 +1,10 @@
+---
+interface Props {
+	id: number;
+}
+
+const { id } = Astro.props;
+const hex = id.toString(16).toUpperCase().padStart(2, '0');
+---
+
+<center>{id}<br/>(0x{hex})</center>
