@@ -1,0 +1,7 @@
+#SIDE: SERVER
+#Range: 0 ~ 500000
+"Rings start power draw" = 2048
+#SIDE: SERVER
+#Range: 0 ~ 500000
+"Rings entity/block transport power draw" = 56
+

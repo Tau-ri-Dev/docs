@@ -1,0 +1,44 @@
+---
+interface Props {
+	src: string;
+	alt?: string;
+	scale?: number;
+}
+
+const { src, alt, scale = 10 } = Astro.props;
+
+if (!Number.isInteger(scale) || scale < 1) {
+	throw new Error('ScaledImage scale must be a positive integer.');
+}
+---
+
+<img
+	src={src}
+	alt={alt ?? ''}
+	data-nearest-neighbor-scale={scale}
+	style="image-rendering: pixelated; height: auto;"
+/>
+
+<script>
+	function scalePixelatedImages() {
+		document
+			.querySelectorAll<HTMLImageElement>('[data-nearest-neighbor-scale]')
+			.forEach((image) => {
+				const applyScale = () => {
+					const scale = Number(image.dataset.nearestNeighborScale);
+					if (!image.naturalWidth || !image.naturalHeight) return;
+
+					image.style.width = `${image.naturalWidth * scale}px`;
+				};
+
+				if (image.complete) {
+					applyScale();
+				} else {
+					image.addEventListener('load', applyScale, { once: true });
+				}
+			});
+	}
+
+	scalePixelatedImages();
+	document.addEventListener('astro:page-load', scalePixelatedImages);
+</script>

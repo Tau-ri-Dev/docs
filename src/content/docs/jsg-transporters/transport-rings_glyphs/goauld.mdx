@@ -1,0 +1,23 @@
+---
+title: Goauld Glyphs
+slug: jsg-transporters/transport-rings/glyphs/goauld
+description: Goauld Glyphs list with their IDs
+tableOfContents: false
+---
+import { Aside, Badge, Code } from '@astrojs/starlight/components';
+import ThemedMask from '/src/components/ThemedMask.astro';
+export const glyphBaseUrl = 'https://raw.githubusercontent.com/Tau-ri-Dev/Addon-JSG-Transporters/1.20.1/src/main/resources/assets/jsg_transporters/textures/gui/symbol/rings/goauld';
+export const goauldGlyphs = {
+    amun: { id: 0, name: "Amun", img: `${glyphBaseUrl}/amun.png` },
+    serket: { id: 1, name: "Serket", img: `${glyphBaseUrl}/serket.png` },
+    khepri: { id: 2, name: "Khepri", img: `${glyphBaseUrl}/khepri.png` },
+    ra: { id: 3, name: "Ra", img: `${glyphBaseUrl}/ra.png` },
+    felluca: { id: 4, name: "Felluca", img: `${glyphBaseUrl}/felluca.png` },
+    cobra: { id: 5, name: "Cobra", img: `${glyphBaseUrl}/cobra.png` }
+};
+
+| <center></center> | <center>Name</center> | <center>Numerical ID</center> | <center>OC/CC ID</center> | <center></center> | <center>Name</center> | <center>Numerical ID</center> | <center>OC/CC ID</center> |
+|--------------------|-----------------------|-----------------------------|---------------------------|--------------------|-----------------------|-----------------------------|---------------------------|
+| <ThemedMask src={goauldGlyphs.amun.img} width="5dvw" height="5dvw" alt="Crater glyph" /> | <center>Amun</center> | <center>{goauldGlyphs.amun.id}</center> | <center>"{goauldGlyphs.amun.name}"</center> | <ThemedMask src={goauldGlyphs.serket.img} width="5dvw" height="5dvw" alt="Libra glyph" /> | <center>Serket</center> | <center>{goauldGlyphs.serket.id}</center> | <center>"{goauldGlyphs.serket.name}"</center> |
+| <ThemedMask src={goauldGlyphs.khepri.img} width="5dvw" height="5dvw" alt="Origin glyph" /> | <center>Khepri</center> | <center>{goauldGlyphs.khepri.id}</center> | <center>"{goauldGlyphs.khepri.name}"</center> | <ThemedMask src={goauldGlyphs.ra.img} width="5dvw" height="5dvw" alt="Centaurus glyph" /> | <center>Ra</center> | <center>{goauldGlyphs.ra.id}</center> | <center>"{goauldGlyphs.ra.name}"</center> |
+| <ThemedMask src={goauldGlyphs.felluca.img} width="5dvw" height="5dvw" alt="Bootes glyph" /> | <center>Felluca</center> | <center>{goauldGlyphs.felluca.id}</center> | <center>"{goauldGlyphs.felluca.name}"</center> | <ThemedMask src={goauldGlyphs.cobra.img} width="5dvw" height="5dvw" alt="Virgo glyph" /> | <center>Cobra</center> | <center>{goauldGlyphs.cobra.id}</center> | <center>"{goauldGlyphs.cobra.name}"</center> |
