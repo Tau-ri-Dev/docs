@@ -7,6 +7,8 @@ sidebar:
 ---
 import RevisionNeeded from '/src/components/RevisionNeeded.astro'
 import { Aside, Badge, Code } from '@astrojs/starlight/components';
+import ScaledImage from '/src/components/ScaledImage.astro';
+export const irisBaseUrl = 'https://raw.githubusercontent.com/Tau-ri-Dev/Mod-JSG/refs/heads/1.20.1/src/main/resources/assets/jsg/textures/item/upgrade/';
 
 Iris and Shield is a protective barrier that is installed on a stargate. This protective barrier is installed in the stargate in a predefined slot. 
 This barrier serves to defend against raiders over servers or against aggressive and friendly mobs that pass through the stargate through the Random Incoming Generator aka RIG.
@@ -17,7 +19,7 @@ Each iris is gradually worn out not only mechanically but also thermally, and on
 
 |  |  |  |  |
 |--|--|--|--|
-| <center>![Titanium Iris](/assets/jsg/iris/iris_t1.webp)</center> | <center>![Trinium Iris](/assets/jsg/iris/iris_t2.webp)</center> | <center>![Creative Iris](/assets/jsg/iris/iris_t3.webp)</center> | <center>![Shield](/assets/jsg/iris/shield.webp)</center> |
+| <center><ScaledImage src={`${irisBaseUrl}titanium_iris.png`} alt="Titanium Iris" /></center> | <center><ScaledImage src={`${irisBaseUrl}trinium_iris.png`} alt="Trinium Iris" /></center> | <center><ScaledImage src="/assets/jsg/iris/creative_iris.webp" alt="Creative Iris" /></center> | <center><ScaledImage src={`${irisBaseUrl}stargate_shield.png`} alt="Shield" /></center> |
 | <center>Titanium Iris</center> | <center>Trinium Iris</center> | <center>Creative Iris</center> | <center>Shield</center> |
 
 Advanced variant of the iris is a shield that has no durability. 
