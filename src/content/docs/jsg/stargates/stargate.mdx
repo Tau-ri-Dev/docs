@@ -10,6 +10,7 @@ import ThemedMask from '/src/components/ThemedMask.astro';
 import ScaledImage from '/src/components/ScaledImage.astro';
 export const originBaseUrl = 'https://raw.githubusercontent.com/Tau-ri-Dev/Mod-JSG/refs/heads/1.20.1/src/main/resources/assets/jsg/textures/point_of_origins/jsg/stargate/';
 export const MWOriginBaseUrl = originBaseUrl + 'milkyway';
+export const upgradeBaseUrl = 'https://raw.githubusercontent.com/Tau-ri-Dev/Mod-JSG/refs/heads/1.20.1/src/main/resources/assets/jsg/textures/item/upgrade/';
 
 Mod contains 5 variants of stargates. 
 However, this does not mean that each stargate has its own unique address system. 
@@ -77,10 +78,13 @@ Stargate can be equipped with modules, all modules are placed in the Stargate GU
 ### Informational modules
 These modules are placed in the slots located on left side. They only serve to gain information about the Stargate and do not affect its function!
 
-|  |  |  |  |
-|--|--|--|--|
-| ![](https://files.justsgmod.eu/stargate_glyph.png_1671138065.png) | ![](https://files.justsgmod.eu/mw_glyph.png_1671138065.png) | ![](https://files.justsgmod.eu/peg_glyph.png_1671139386.png) | ![](https://files.justsgmod.eu/uni_glyph.png_1671138065.png) |
-| <center>Stargate glyph crystal</center> | <center>Milky Way glyph crystal</center> | <center>Pegasus glyph crystal</center> | <center>Universe glyph crystal</center> |
+|  |  |
+|--|--|
+| <ScaledImage src={`${upgradeBaseUrl}extended_address_crystal.png`} /> | <center>Extended Address crystal</center> |
+| <ScaledImage src={`${upgradeBaseUrl}static_address_crystal.png`} /> | <center>Static Address crystal</center> |
+| <ScaledImage src={`${upgradeBaseUrl}milkyway_glyph_crystal.png`} /> | <center>Milky Way glyph crystal</center> |
+| <ScaledImage src={`${upgradeBaseUrl}pegasus_glyph_crystal.png`} /> | <center>Pegasus glyph crystal</center> |
+| <ScaledImage src={`${upgradeBaseUrl}universe_glyph_crystal.png`} /> | <center>Universe glyph crystal</center> |
 
 These modules unlock a tab on the left side that displays the address symbols when opened. In this tab, in the lower right corner, there is a slot where you can place a notebook page. Once progress bar for that slot fills, the address will be written to that notebook page
 
@@ -99,10 +103,12 @@ This module is used to display the first 6 symbols of Universe address. This sin
 ### Functional modules
 These modules are placed in the remaining slots located in middle and on right side. Functional modules unlock additional features or enhance existing ones as such will hear in be referred to as upgrades!
 
-|  |  |  |  |
-|--|--|--|--|
-| ![](/assets/jsg/stargates/capacitor.webp) | ![](/assets/jsg/iris/iris.webp) | ![](/assets/jsg/iris/shield.webp) | ![](/assets/jsg/stargates/overlay.webp) |
-| <center>Capacitor</center> | <center>Iris upgrade</center> | <center>Shield upgrade</center> | <center>Overlay upgrade</center> |
+|  |  |
+|--|--|
+| <ScaledImage src="/assets/jsg-core/energy_crystal.webp" /> | <center>Energy Crystal</center> |
+| <ScaledImage src="/assets/jsg/iris/iris.webp" /> | <center>Iris upgrade</center> |
+| <ScaledImage src="https://raw.githubusercontent.com/Tau-ri-Dev/Mod-JSG/refs/heads/1.20.1/src/main/resources/assets/jsg/textures/item/upgrade/stargate_shield.png" /> | <center>Shield upgrade</center> |
+| ![](/assets/jsg/stargates/overlay.webp) | <center>Overlay upgrade</center> |
 
 
 These upgrades expand the gate with additional useful functions or features. Upgrades unlock the energy storage of the stargate, change its appearance (possibly even PoO) or add a protective barrier - Iris / Shield
