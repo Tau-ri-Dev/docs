@@ -5,7 +5,97 @@ description: Transport Rings variants, construction and more
 sidebar:
     order: 2
 ---
+import { Aside, Badge, Code } from '@astrojs/starlight/components';
+import CommingSoon from '/src/components/CommingSoon.astro';
+import ScaledImage from '/src/components/ScaledImage.astro';
+import WIP from '/src/components/WIP.astro';
+
+import { assets } from '../index.mdx';
+export const moduleTextures = assets + `textures/item/crystal`
+
+<WIP />
 
 Mod contains 3 varients of transport rings.
 However, this does not mean that each ring type has its own unique address system.
 These rings can be connected to the respective control panel according to the ring type - more about this in the [Rings Control Panels](./control-panels) section.
+
+## Construction
+The Construction of transport rings is quite simple, once you have crafted the block you just place it
+<CommingSoon>
+Transport rings have a facing direction, this property does not affect whether 2 rings can connect to eachother for a transport
+however, it does affect how the volume will be transported see [Usage](#usage)
+</CommingSoon>
+
+## GUI (Interface)
+The transport rings GUI can be opened by right-clicking on the transport rings block.
+This GUI displays important information and allows to install modules that may extend the functionality of the rings.
+Unlike the classic Minecraft GUI, there are pull-out tabs here. Some tabs only appear after installing the appropriate module.
+
+![Transport Rings GUI]()
+Description of individual slots:
+- Slots (1) for crystal modules, allowed modules: Anceient Glyph crystal, Ori Glyph crystal, Goauld Glyph crystal, Dimensional Tunneling crystal
+- Slot (2) for energy crystals, allowed modules: see [tags](../data/tags/items)
+- Energy Buffer (3), this bar displays the amount of energy available in transport rings
+
+### <center>Tabs</center>
+|  |  |  |  |
+|--|--|--|--|
+| <ScaledImage src="/assets/jsg-transporters/rings/ancient_address_tab.webp" /> | Ancient Address tab | <ScaledImage src="/assets/jsg-transporters/rings/ori_address_tab.webp" /> | Ori Address tab |
+| <ScaledImage src="/assets/jsg-transporters/rings/goauld_address_tab.webp" /> | Goauld Address tab | <ScaledImage src="/assets/jsg-core/gui/biome_overlay_tab.webp" /> | Overlay tab |
+| <ScaledImage src="/assets/jsg-core/gui/config_tab.webp" /> | Config tab | <ScaledImage src="/assets/jsg-transporters/rings/parameters_tab.webp" /> | Parameters tab |
+
+- `Address tabs:` These tabs are only displayed if the relevant glyph crystal is inserted into one of the crystal slots.
+- `Config tab:` This tab is only visible when the player is in creative mode. In the tab, configuration parameters of the given transport rings can be edited e.g.: number of energy crystals
+- `Overlay tab:` This tab is used to change the texture of the transport rings. This is done by inserting a specific item or block into the slot in this tab.
+- `Parameters tab:` This tab is used to change the parameters of the transport rings. namely the name and Distance, for more information on Distance see [Usage](#usage).
+
+## Modules (Upgrades)
+Transport rings can be equipped with modules, all modules are installed in the transport rings GUI at predetermined positions. These modules can be divided into 2 categories:
+- Informational
+- Functional
+
+### Informational modules
+Informational modules are modules that provide information about the transport rings, these modules do not affect the functionality of the transport rings.
+|  |  |  |  |
+|--|--|--|--|
+| <ScaledImage src={`${moduleTextures}/ancient_glyph_crystal.png`} /> | Ancient glyph crystal | <ScaledImage src={`${moduleTextures}/ori_glyph_crystal.png`} /> | Ori glyph crystal |
+| <ScaledImage src={`${moduleTextures}/goauld_glyph_crystal.png`} /> | Goa'uld glyph crystal |
+
+#### Ancient glyph crystal
+This module unlocks the Ancient Address tab, which displays the ancient address of this set of rings
+
+#### Ori glyph crystal
+This module unlocks the Ori Address tab, which displays the Ori address of this set of rings
+
+#### Goauld glyph crystal
+This module unlocks the Goauld Address tab, which displays the Goauld address of this set of rings
+
+
+### Functional modules
+Functional modules unlock additional features or enhance existing ones as such will hear in be referred to as upgrades!
+
+|  |  |  |  |
+|--|--|--|--|
+| <ScaledImage src="/assets/jsg-core/energy_crystal.png" /> | Energy crystal | <ScaledImage src={`${moduleTextures}/dimensional_tunneling_upgrade_crystal.png`} /> | Dimensional tunneling upgrade crystal |
+| ![](/assets/jsg/stargates/overlay.webp) | Overlay | 
+
+#### Energy crystal
+Each energy crystal expands the energy buffer of the transport rings. The Buffer is divided into 4 sections, 1 for the internal buffer and 3 forenergy crystals.
+
+#### Dimensional tunneling upgrade crystal
+This module unlocks the ability to use rings to travel between dimensions.
+in order to dial between two dimensions they must be close enough as determined by the config see [General config](/jsg-transporters/configuration/general)  and [Dimension config](/jsg-transporters/configuration/dimensions) for more information.
+
+#### Overlay
+This upgrade affects the appearance of the rings. More about this can be found in the next section of this documentation ([Overlay](#overlay)).
+
+## Biome Overlays
+<CommingSoon>
+rings change their appearance depending on the biome they are in. This change in appearance depending on the location is called Biome Overlay. 
+This overlay is assigned automatically according to the parameters set in jsg-core's [biome overlay tags](/jsg-core/data/tags/biome-overlay/). However, overlay can also be overridden - in the GUI it is located on the right side of the biome overlay tab. 
+Blocks or items that characterize the given overlay can be placed in this tab - these blocks or items can be edited using jsg-core's [biome overlay items tags](/jsg-core/data/tags/overlay-items/)
+</CommingSoon>
+
+## Usage
+
+
