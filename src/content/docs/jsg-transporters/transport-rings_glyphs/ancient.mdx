@@ -7,11 +7,22 @@ tableOfContents: false
 import { Aside, Badge, Code } from '@astrojs/starlight/components';
 import ThemedMask from '/src/components/ThemedMask.astro';
 export const glyphBaseUrl = 'https://raw.githubusercontent.com/Tau-ri-Dev/Addon-JSG-Transporters/1.20.1/src/main/resources/assets/jsg_transporters/textures/gui/symbol/rings/ancient';
+export const ancientGlyphs = {
+    selen: { id: 0, name: "Selen", img: `${glyphBaseUrl}/selen.png` },
+    tiris: { id: 1, name: "Tiris", img: `${glyphBaseUrl}/tiris.png` },
+    varun: { id: 2, name: "Varun", img: `${glyphBaseUrl}/varun.png` },
+    elyra: { id: 3, name: "Elyra", img: `${glyphBaseUrl}/elyra.png` },
+    ankor: { id: 4, name: "Ankor", img: `${glyphBaseUrl}/ankor.png` },
+    sythis: { id: 5, name: "Sythis", img: `${glyphBaseUrl}/sythis.png` },
+    aurin: { id: 6, name: "Aurin", img: `${glyphBaseUrl}/aurin.png` },
+    velar: { id: 7, name: "Velar", img: `${glyphBaseUrl}/velar.png` },
+    omnis: { id: 8, name: "Omnis", img: `${glyphBaseUrl}/omnis.png` }
+};
 
 | <center></center> | <center>Name</center> | <center>Numerical ID</center> | <center>OC/CC ID</center> | <center></center> | <center>Name</center> | <center>Numerical ID</center> | <center>OC/CC ID</center> |
 |--------------------|-----------------------|-----------------------------|---------------------------|--------------------|-----------------------|-----------------------------|---------------------------|
-| <ThemedMask src={`${glyphBaseUrl}/selen.png`} width="5dvw" height="5dvw" alt="Selen glyph" /> | <center>Selen</center> | <center>0</center> | <center>"Selen"</center> | <ThemedMask src={`${glyphBaseUrl}/tiris.png`} width="5dvw" height="5dvw" alt="Tiris glyph" /> | <center>Tiris</center> | <center>1</center> | <center>"Tiris"</center> |
-| <ThemedMask src={`${glyphBaseUrl}/varun.png`} width="5dvw" height="5dvw" alt="Varun glyph" /> | <center>Varun</center> | <center>2</center> | <center>"Varun"</center> | <ThemedMask src={`${glyphBaseUrl}/elyra.png`} width="5dvw" height="5dvw" alt="Elyra glyph" /> | <center>Elyra</center> | <center>3</center> | <center>"Elyra"</center> |
-| <ThemedMask src={`${glyphBaseUrl}/ankor.png`} width="5dvw" height="5dvw" alt="Ankor glyph" /> | <center>Ankor</center> | <center>4</center> | <center>"Ankor"</center> | <ThemedMask src={`${glyphBaseUrl}/sythis.png`} width="5dvw" height="5dvw" alt="Sythis glyph" /> | <center>Sythis</center> | <center>5</center> | <center>"Sythis"</center> |
-| <ThemedMask src={`${glyphBaseUrl}/aurin.png`} width="5dvw" height="5dvw" alt="Aurin glyph" /> | <center>Aurin</center> | <center>6</center> | <center>"Aurin"</center> | <ThemedMask src={`${glyphBaseUrl}/velar.png`} width="5dvw" height="5dvw" alt="Velar glyph" /> | <center>Velar</center> | <center>7</center> | <center>"Velar"</center> |
-| <ThemedMask src={`${glyphBaseUrl}/omnis.png`} width="5dvw" height="5dvw" alt="Omnis glyph" /> | <center>Omnis</center> | <center>8</center> | <center>"Omnis"</center> | | | | |
+| <ThemedMask src={ancientGlyphs.selen.img} width="5dvw" height="5dvw" alt="Selen glyph" /> | <center>Selen</center> | <center>{ancientGlyphs.selen.id}</center> | <center>"{ancientGlyphs.selen.name}"</center> | <ThemedMask src={ancientGlyphs.tiris.img} width="5dvw" height="5dvw" alt="Tiris glyph" /> | <center>Tiris</center> | <center>{ancientGlyphs.tiris.id}</center> | <center>"{ancientGlyphs.tiris.name}"</center> |
+| <ThemedMask src={ancientGlyphs.varun.img} width="5dvw" height="5dvw" alt="Varun glyph" /> | <center>Varun</center> | <center>{ancientGlyphs.varun.id}</center> | <center>"{ancientGlyphs.varun.name}"</center> | <ThemedMask src={ancientGlyphs.elyra.img} width="5dvw" height="5dvw" alt="Elyra glyph" /> | <center>Elyra</center> | <center>{ancientGlyphs.elyra.id}</center> | <center>"{ancientGlyphs.elyra.name}"</center> |
+| <ThemedMask src={ancientGlyphs.ankor.img} width="5dvw" height="5dvw" alt="Ankor glyph" /> | <center>Ankor</center> | <center>{ancientGlyphs.ankor.id}</center> | <center>"{ancientGlyphs.ankor.name}"</center> | <ThemedMask src={ancientGlyphs.sythis.img} width="5dvw" height="5dvw" alt="Sythis glyph" /> | <center>Sythis</center> | <center>{ancientGlyphs.sythis.id}</center> | <center>"{ancientGlyphs.sythis.name}"</center> |
+| <ThemedMask src={ancientGlyphs.aurin.img} width="5dvw" height="5dvw" alt="Aurin glyph" /> | <center>Aurin</center> | <center>{ancientGlyphs.aurin.id}</center> | <center>"{ancientGlyphs.aurin.name}"</center> | <ThemedMask src={ancientGlyphs.velar.img} width="5dvw" height="5dvw" alt="Velar glyph" /> | <center>Velar</center> | <center>{ancientGlyphs.velar.id}</center> | <center>"{ancientGlyphs.velar.name}"</center> |
+| <ThemedMask src={ancientGlyphs.omnis.img} width="5dvw" height="5dvw" alt="Omnis glyph" /> | <center>Omnis</center> | <center>{ancientGlyphs.omnis.id}</center> | <center>"{ancientGlyphs.omnis.name}"</center> | | | | |

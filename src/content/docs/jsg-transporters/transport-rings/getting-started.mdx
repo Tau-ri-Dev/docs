@@ -1,0 +1,75 @@
+---
+title: Getting started with Transport Rings
+slug: jsg-transporters/transport-rings/getting-started
+description: How to construct and use transport rings
+sidebar:
+  order: 0
+---
+import { Aside, Badge, Code } from '@astrojs/starlight/components';
+import ThemedMask from '/src/components/ThemedMask.astro';
+import { ancientGlyphs } from '../transport-rings_glyphs/ancient.mdx';
+import { goauldGlyphs } from '../transport-rings_glyphs/goauld.mdx';
+import { oriGlyphs } from '../transport-rings_glyphs/ori.mdx';
+import WIP from '/src/components/WIP.astro';
+
+<WIP />
+
+A transport rings (commonly known as rings) are a teleportation device originally created by the Ancients to allow them to easily and almost instantly travel across
+relativly short distances (intra/interplanetary). Each set of transport rings has its own set of symbols for a given type.
+
+<div style="width: 25dvw">
+{/* ![Stargate](/assets/jsg/stargates/gate_milkyway.webp) */}
+</div>
+
+## Address system
+Every type of transport rings has its own address system - symbols that the rings work with.<br/>
+The mod contains 3 types of address systems. All symbols including all information can be found in [Transport rings Glyphs](/jsg-transporters/transport-rings/glyphs)
+
+### Ancient
+<center>**Example of address for this system:**</center>
+<center>
+|  |  |  |  |
+|--|--|--|--|
+| <ThemedMask src={ancientGlyphs.tiris.img} width="5dvw" height="5dvw" alt={ancientGlyphs.tiris.name} /> | <ThemedMask src={ancientGlyphs.varun.img} width="5dvw" height="5dvw" alt={ancientGlyphs.varun.name} /> | <ThemedMask src={ancientGlyphs.ankor.img} width="5dvw" height="5dvw" alt={ancientGlyphs.ankor.name} /> | <ThemedMask src={ancientGlyphs.elyra.img} width="5dvw" height="5dvw" alt={ancientGlyphs.elyra.name} /> |
+</center>
+### Goauld
+<center>**Example of address for this system:**</center>
+<center>
+|  |  |  |  |
+|--|--|--|--|
+| <ThemedMask src={goauldGlyphs.felluca.img} width="5dvw" height="5dvw" alt={goauldGlyphs.felluca.name} /> | <ThemedMask src={goauldGlyphs.felluca.img} width="5dvw" height="5dvw" alt={goauldGlyphs.felluca.name} /> | <ThemedMask src={goauldGlyphs.serket.img} width="5dvw" height="5dvw" alt={goauldGlyphs.serket.name} /> | <ThemedMask src={goauldGlyphs.felluca.img} width="5dvw" height="5dvw" alt={goauldGlyphs.felluca.name} /> |
+</center>
+
+### Ori
+<center>**Example of address for this system:**</center>
+<center>
+|  |  |  |  |
+|--|--|--|--|
+| <ThemedMask src={oriGlyphs.flame.img} width="5dvw" height="5dvw" alt={oriGlyphs.flame.name} /> | <ThemedMask src={oriGlyphs.salvation.img} width="5dvw" height="5dvw" alt={oriGlyphs.salvation.name} /> | <ThemedMask src={oriGlyphs.radiance.img} width="5dvw" height="5dvw" alt={oriGlyphs.radiance.name} /> | <ThemedMask src={oriGlyphs.judgment.img} width="5dvw" height="5dvw" alt={oriGlyphs.judgment.name} /> |
+</center>
+
+
+### Selecting the correct type of address system:
+Each set of rings has these 3 types of addresses - these addresses are used to create a connection between rings.<br/>
+The required address type must be selected according to the type of rings from which the address will be entered.<br/>
+Therefore, it is not possible to create an outgoing connection from a set of Goauld rings using the Ori or Ancient address systems.
+
+### Rings address assignment
+Each transport ring address is unique. There are several parameters used to create the address: The x,y,z coordinates and dimension in which the stargate base block is located.<br/>
+Since the address is bound according to the parameters listed above, the rings' address can be preserved
+by breaking the old set of rings and building a new one in its place
+
+Another welcome feature is that multiple rings can be placed in one chunk
+
+### Address length
+rings addresses consist of 4 symbols + Point of Origin *(PoO)
+PoO is always the last glyph in the address but may not always be displayed
+
+<Aside type="note">
+More information about obtaining addresses and writing them down on notebook pages or in the Universe dialer can be found in the sections 
+[Orlin's gate](/jsg/stargates/orlin), 
+[Stargate](/jsg/stargates/stargate) and 
+[Cartouches](/jsg/getting-started/mechanics/#cartouches)
+</Aside>
+
+## Construction
