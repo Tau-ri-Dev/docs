@@ -6,6 +6,10 @@ sidebar:
   order: 2
 ---
 import OutOfDate from '/src/components/OutOfDate.astro'
+import ThemedMask from '/src/components/ThemedMask.astro';
+import ScaledImage from '/src/components/ScaledImage.astro';
+export const originBaseUrl = 'https://raw.githubusercontent.com/Tau-ri-Dev/Mod-JSG/refs/heads/1.20.1/src/main/resources/assets/jsg/textures/point_of_origins/jsg/stargate/';
+export const MWOriginBaseUrl = originBaseUrl + 'milkyway';
 
 Mod contains 5 variants of stargates. 
 However, this does not mean that each stargate has its own unique address system. 
@@ -31,7 +35,7 @@ Settings for this assignment can be set in the [jsgDimensions](/jsg/configuratio
 Milkyway PoOs can be extended using [PoO library](https://www.curseforge.com/minecraft/customization/jsg-addon-mwpoo), which adds 20 new PoOs
 |  |  |  |  |  |
 |--|--|--|--|--|
-| ![](https://files.justsgmod.eu/PoO_Abydos.png_1671277663.png) | ![](https://files.justsgmod.eu/PoO_Beta.png_1671277663.png) | ![](https://files.justsgmod.eu/PoO_Avenger.png_1671277663.png) | ![](https://files.justsgmod.eu/PoO_Gamekeeper.png_1671277663.png) | ![](https://files.justsgmod.eu/PoO_Earth_another.png_1671277663.png) |
+| <ThemedMask src={MWOriginBaseUrl + '/abydos/icon.png'} width="5dvw" height="5dvw" alt="Abydos - Sand" /> | <ThemedMask src={MWOriginBaseUrl + '/antarctica/icon.png'} width="5dvw" height="5dvw" alt="Beta stargate - Cold" /> | <ThemedMask src={`${MWOriginBaseUrl}/nether/icon.png`} width="5dvw" height="5dvw" alt="Avenger - Nether" /> | <ThemedMask src={MWOriginBaseUrl + '/p7j989/icon.png'} width="5dvw" height="5dvw" alt="Gamekeeper - Overworld" /> | <ThemedMask src={MWOriginBaseUrl + '/default/icon.png'} width="5dvw" height="5dvw" alt="Earth - Another" /> |
 | <center>Abydos - Sand</center> | <center>Beta stargate - Cold</center> | <center>Avenger - Nether</center> | <center>P7J-989 - End</center> | <center>Original Movie</center> |
 
 ## GUI (Interface)
@@ -47,10 +51,12 @@ Description of individual slots:
 - Energy Buffer (4), this bar displays the amount of energy available in stargate
 
 ### <center>Tabs</center>
-|  |  |  |  |  |
-|--|--|--|--|--|
-| ![](/assets/jsg/stargates/tab_address.webp) | ![](/assets/jsg/stargates/tab_config.webp) | ![](/assets/jsg/stargates/tab_overlay.webp) | ![](/assets/jsg/stargates/tab_iris.webp) | ![](/assets/jsg/stargates/tab_info.webp) |
-| <center>Address tab</center> | <center>Config tab</center> | <center>Overlay tab</center> | <center>Iris tab</center> | <center>Info tab</center> |
+|  |  |  |  |
+|--|--|--|--|
+| <ScaledImage src="/assets/jsg/gui/milkyway_address_tab.webp" /> | Milkyway Address tab |  <ScaledImage src="/assets/jsg-core/gui/biome_overlay_tab.webp" /> | Biome Overlay tab |
+| <ScaledImage src="/assets/jsg/gui/pegasus_address_tab.webp" /> | Pegasus Address tab | <ScaledImage src="/assets/jsg/gui/iris_tab.webp" /> | Iris tab |
+| <ScaledImage src="/assets/jsg/gui/universe_address_tab.webp" /> | Universe Address tab | <ScaledImage src="/assets/jsg-core/gui/info_tab.webp" />  | Info tab |
+| <ScaledImage src="/assets/jsg-core/gui/config_tab.webp" /> | Config tab |
 
 - `Address tab:` This tab is only displayed if a glyph crystal is inserted into one of the crystal slots. 
 This tab also allows you to write addresses to a notebook page or, in the case of universe addresses, to the universe dialer memory. 
